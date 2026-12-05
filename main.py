@@ -22,7 +22,7 @@ except ImportError:
 
 # ==================== 配置区域 ====================
 RENEW_URLS = [
-    "https://host2play.gratis/server/renew?i=628f560b-75eb-4dd6-a70f-766189e7574e",
+    "https://host2play.gratis/server/renew?i=0e499e04-e159-498d-bd30-d293d83fe310",
     # 添加更多链接
 ]
 
